@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Vehículos</title>
+</head>
+<body>
+
+<h1>Gestión de Vehículos</h1>
+
+<input type="number" id="idBuscar" placeholder="ID">
+
+<button onclick="buscarVehiculo()">Buscar</button>
+<button onclick="listarVehiculos()">Listar Todos</button>
+
+<hr>
+
+<input type="text" id="modelo" placeholder="Modelo">
+<input type="text" id="categoria" placeholder="Categoría">
+<input type="text" id="descripcion" placeholder="Descripción">
+<input type="number" id="precio" placeholder="Precio por día">
+<input type="number" id="stock" placeholder="Unidades disponibles">
+
+<br><br>
+
+<button onclick="crearVehiculo()">Crear</button>
+<button onclick="actualizarVehiculo()">Actualizar</button>
+<button onclick="eliminarVehiculo()">Eliminar</button>
+
+<pre id="resultado"></pre>
+
+<script src="app.js"></script>
+
+</body>
+</html>
